@@ -1,0 +1,41 @@
+# Only include template/ and setup.js in the npm package
+# Everything else should be excluded
+
+# Development and build files
+node_modules/
+.next/
+.vercel/
+.env*
+*.log
+
+# Git files
+.git/
+.gitignore
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lock files (users will generate their own)
+package-lock.json
+yarn.lock
+
+# Test directories
+test-*/
+
+# Cache directories
+.cache/
+.npm/
+.eslintcache
+
+# Only these files should be included:
+# - template/ (entire directory)
+# - setup.js
+# - package.json
+# - README.md
